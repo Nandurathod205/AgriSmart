@@ -260,7 +260,7 @@ def weather():
     city = "Gangavati"
     result = None
     if request.method == "POST":
-        city = request.form.get("city", "Gangavathi").strip() or "Gangavathi"
+        city = request.form.get("city", "Gangavati").strip() or "Gangavati"
         result = get_weather(city)
     content = """
     <section class="card">
