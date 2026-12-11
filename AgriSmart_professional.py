@@ -257,7 +257,7 @@ def get_weather(city):
 
 @app.route("/weather", methods=["GET", "POST"])
 def weather():
-    city = "Gangavathi"
+    city = "Gangavati"
     result = None
     if request.method == "POST":
         city = request.form.get("city", "Gangavathi").strip() or "Gangavathi"
